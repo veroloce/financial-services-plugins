@@ -5,7 +5,12 @@ This is a marketplace of Claude Cowork plugins for financial services profession
 ## Repository Structure
 
 ```
-├── investment-banking/  # Investment banking productivity
+├── financial-analysis/   # Core financial modeling (install first)
+├── investment-banking/   # Investment banking: CIMs, teasers, merger models
+├── equity-research/      # Equity research: earnings updates, coverage reports
+├── private-equity/       # Private equity: due diligence, IC memos, KPIs
+├── wealth-management/    # Wealth management: client reviews, financial plans
+└── partner-built/        # Third-party plugins (LSEG, S&P Global)
 ```
 
 ## Plugin Structure
